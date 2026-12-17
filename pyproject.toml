@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "l7proxy"
+version = "0.1.0"
+description = "A layer-7 HTTP reverse proxy and firewall with rule inspection."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Ciberespai Team", email = "noahv10fox@gmail.com" }]
+keywords = ["proxy", "firewall", "http", "reverse-proxy", "waf"]
+
+[project.scripts]
+l7proxy = "l7proxy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
