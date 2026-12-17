@@ -1,0 +1,6 @@
+{
+  "rules": [
+    { "action": "deny", "path": "/secret*" },
+    { "action": "allow", "path": "*" }
+  ]
+}
